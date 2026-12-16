@@ -67,22 +67,6 @@ OpenSCAD with [inputs.scad](enclosure/source/inputs.scad) beside it.
   <img src="assets/perfboard.png" width="420" alt="Hand-soldered wires on the back of the perfboard inside the open case">
 </p>
 
-The photo shows the solder side of the board. Several connections use the same wire colour.
-
-The build uses a **40 × 60 mm perfboard** with 2.54 mm pitch.
-Use the pin table above to trace connections.
-
-1. Fit the three caps from inside the front shell and install the keeper.
-   Check that each cap moves freely.
-2. Secure the display separately. The case has no integrated LCD clips.
-   Mount the XIAO on the display side of the perfboard with USB-C pointing
-   left when viewed from the front. Seat the board on its four supports.
-3. Secure the battery and piezo in the rear pockets. The model allows
-   30 × 40 × 5 mm for the cell and 4.5 mm between the cell and board.
-   Insulate exposed joints and check for pressure on the cell before closing.
-4. Route wires clear of the seam. The design has ten M2 screw positions
-   (two keeper, four board, four case). Check screw lengths against your print.
-
 ## Build and install
 
 1. Install **esp32 by Espressif Systems** in Arduino IDE's Boards Manager.
