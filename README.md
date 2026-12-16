@@ -63,6 +63,12 @@ OpenSCAD with [inputs.scad](enclosure/source/inputs.scad) beside it.
 
 ### Inside the case
 
+<p align="center">
+  <img src="assets/perfboard.png" width="420" alt="Hand-soldered wires on the back of the perfboard inside the open case">
+</p>
+
+The photo shows the solder side of the board. Several connections use the same wire colour.
+
 The build uses a **40 × 60 mm perfboard** with 2.54 mm pitch.
 Use the pin table above to trace connections.
 
