@@ -3,12 +3,20 @@
 A three-button virtual pet for the Seeed Studio XIAO ESP32S3 and a 240 × 240 ST7789 display.
 Feed the cat, clean up after it and play a quick game as it grows from kitten to adult.
 
+<p align="center">
+  <img src="assets/pet.png" width="43%" alt="A ten-day-old kitten on the physical display">
+  <img src="assets/draw.png" width="43%" alt="A Lottery card showing a custom dog photo">
+</p>
+
+The finished build uses a [3D-printed case](#3d-printed-case) and a hand-wired perfboard.
+The dog photo above is a custom card.
+
 ![The pet screen, Mouse hunt and Cat echo](assets/overview.png)
 
 | ![Lottery card turning over to reveal a pixel art pet](assets/lottery.gif) | **Lottery** gives you one draw per pet day. Each card appears once before the deck repeats. The sketch includes two illustrated cards. You can replace them with your own photos. |
 | --- | --- |
 
-*Simulated screens captured from the firmware renderer on a computer.*
+*The three pixel-art screens and animated card are simulated captures from the firmware renderer.*
 
 ## What you can do
 
@@ -35,6 +43,39 @@ The firmware enables internal pull-ups.
 
 The display is mounted upside down. Adjust `DISPLAY_ROTATION` in
 [HardwareConfig.h](Tamagotchi/HardwareConfig.h) if yours faces the other way.
+
+## 3D-printed case
+
+The photographed build uses the **+1.5 mm rear shell**. The body measures
+54 × 74 × 27 mm and stands 84.5 mm tall including the ears.
+
+| Printable part | Copies | Orientation |
+| --- | ---: | --- |
+| [Front shell](enclosure/stl/front_shell.stl) | 1 | Outer face down |
+| [Rear shell](enclosure/stl/rear_shell.stl) | 1 | Outer face down |
+| [Button cap](enclosure/stl/button_cap_print_3.stl) | 3 | Button head down |
+| [Button keeper](enclosure/stl/button_keeper.stl) | 1 | Flat |
+
+Print at 100% in millimetres. Suggested starting settings are PETG, a 0.4 mm
+nozzle and 0.2 mm layers. Check the front board ledges for support in your slicer.
+To adapt the fit, open [enclosure.scad](enclosure/source/enclosure.scad) in
+OpenSCAD with [inputs.scad](enclosure/source/inputs.scad) beside it.
+
+### Inside the case
+
+The build uses a **40 × 60 mm perfboard** with 2.54 mm pitch.
+Use the pin table above to trace connections.
+
+1. Fit the three caps from inside the front shell and install the keeper.
+   Check that each cap moves freely.
+2. Secure the display separately. The case has no integrated LCD clips.
+   Mount the XIAO on the display side of the perfboard with USB-C pointing
+   left when viewed from the front. Seat the board on its four supports.
+3. Secure the battery and piezo in the rear pockets. The model allows
+   30 × 40 × 5 mm for the cell and 4.5 mm between the cell and board.
+   Insulate exposed joints and check for pressure on the cell before closing.
+4. Route wires clear of the seam. The design has ten M2 screw positions
+   (two keeper, four board, four case). Check screw lengths against your print.
 
 ## Build and install
 
