@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+build/
+
+# Firmware and media images can contain personal photos or video.
+*.bin
+*.elf
+*.map
+
+# Keep the tracked Photos.h fallback separate from local media.
+photos/
+video/
+previews/
+Tamagotchi/PhotosLocal.h
+
+# Local tooling and archives
+.idea/
+.claude/
+.agents/
+skills-lock.json
+*.zip

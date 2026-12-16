@@ -1,0 +1,11 @@
+# XIAO ESP32-S3, 8 MB flash. Same as the core's default_8MB up to 0x340000,
+# so NVS (pet save, high scores) and the app slot keep their addresses.
+# The unused OTA slot + SPIFFS become one read-only media partition holding
+# media.bin (video + audio), written once with:
+#   esptool.py --chip esp32s3 write_flash 0x340000 build/media.bin
+# Name,   Type, SubType, Offset,   Size,     Flags
+nvs,      data, nvs,     0x9000,   0x5000,
+otadata,  data, ota,     0xe000,   0x2000,
+app0,     app,  ota_0,   0x10000,  0x330000,
+media,    data, 0x40,    0x340000, 0x4B0000,
+coredump, data, coredump,0x7F0000, 0x10000,
